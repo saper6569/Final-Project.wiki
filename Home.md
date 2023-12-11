@@ -2,10 +2,10 @@
 Ryder, Sanija, Amin
 Make a Top Down Game.
 
-a) PROJECT BACKGROUND
+## a) PROJECT BACKGROUND
 After having played a bunch of games with overhead perspective for the past 10 months. We could not find an entertaining game that is action and adventure with the goal of being a souls game. A souls game is an action role playing game with high difficulty being a stamina bar on attack so you can not spam the attack button and for dodging so there are consequences for spamming certain buttons. People who love the action overhead perspective games would love to see a game where it has the souls game concept but in a castle as the main area of interest. The point of the game is to entertain people who crave the overhead perspective to a whole new level by making a mix of overhead perspective and souls type game. 
 
-b) STAKEHOLDERS
+## b) STAKEHOLDERS
 The stakeholders of our project consist of the development team, the clients, and the project supervisor. The development team is made up by Ryder West, who is the project manager as well as the main graphic artist. Sanija Periera who is the technical writer and lead programmer, and Amin Yamini who is the systems analyst and the main innovator. The development team is responsible for the completion and the quality of the project by the deadline. The aforementioned clients include; Emma Williams, Luka Dabic, ADD OTHER CLIENTS. The clients expect a well made game that is fun to play by the project deadline. Lastly, the supervisor of the project is Mr. Cutten. He requires a project that follows the project guidelines and meets his project standards.
 
 c) USERS
