@@ -1,7 +1,6 @@
 # ICS4U Final Project - Software Scope Document 
-# Ryder, Sanija, Amin
-
-# Make a Top Down Game.
+Ryder, Sanija, Amin
+Make a Top Down Game.
 
 a) PROJECT BACKGROUND
 After having played a bunch of games with overhead perspective for the past 10 months. We could not find an entertaining game that is action and adventure with the goal of being a souls game. A souls game is an action role playing game with high difficulty being a stamina bar on attack so you can not spam the attack button and for dodging so there are consequences for spamming certain buttons. People who love the action overhead perspective games would love to see a game where it has the souls game concept but in a castle as the main area of interest. The point of the game is to entertain people who crave the overhead perspective to a whole new level by making a mix of overhead perspective and souls type game. 
